@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    height: 500px;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .clock {
+    width: 260px;
+    height: 260px;
+    background: #ffffff;
+    border-radius: 50%;
+    border: 6px solid #334155;
+    position: relative;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    align-items: center;
+    margin: 0 auto;
+  }
+
+
+  .clock::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border-radius: 50%;
+    border: 3px solid #94a3b8;
+  }
+
+
+  .hour {
+    width: 6px;
+    height: 50px;
+    background: #1e293b;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: bottom;
+    border-radius: 6px;
+    transform: translate(-50%, -100%) rotate(0deg);
+  }
+
+  .minute {
+    width: 4px;
+    height: 80px;
+    background: #475569;
+    position: absolute;
+    left: 50%;
+    top: 53%;
+    transform-origin: bottom;
+    border-radius: 4px;
+    transform: translate(-50%, -100%) rotate(0deg);
+  }
+
+  .second {
+    width: 2px;
+    height: 100px;
+    background: #690900;
+    position: absolute;
+    left: 50%;
+    top: 48%;
+    transform-origin: bottom;
+    border-radius: 4px;
+    transform: translate(-50%, -100%) rotate(0deg);
+  }
+
+  .center {
+    width: 14px;
+    height: 14px;
+    background: #1e293b;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .num {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(0%, 0%);
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+}
+.n1  {
+    transform: translate(-50%, -50%) 
+               rotate(30deg)  
+               translate(0, -100px) 
+               rotate(-30deg);
+  }
+  .n2  {
+    transform: translate(-50%, -50%) 
+               rotate(60deg)  
+               translate(0, -100px) 
+               rotate(-60deg);
+  }
+  .n3  {
+    transform: translate(-50%, -50%) 
+               rotate(90deg)  
+               translate(0, -100px) 
+               rotate(-90deg);
+  }
+  .n4  {
+    transform: translate(-50%, -50%) 
+               rotate(120deg) 
+               translate(0, -100px) 
+               rotate(-120deg);
+  }
+  .n5  {
+    transform: translate(-50%, -50%) 
+               rotate(150deg) 
+               translate(0, -100px) 
+               rotate(-150deg);
+  }
+  .n6  {
+    transform: translate(-50%, -50%) 
+               rotate(180deg) 
+               translate(0, -100px) 
+               rotate(-180deg);
+  }
+  .n7  {
+    transform: translate(-50%, -50%) 
+               rotate(210deg) 
+               translate(0, -100px) 
+               rotate(-210deg);
+  }
+  .n8  {
+    transform: translate(-50%, -50%) 
+               rotate(240deg) 
+               translate(0, -100px) 
+               rotate(-240deg);
+  }
+  .n9  {
+    transform: translate(-50%, -50%) 
+               rotate(270deg) 
+               translate(0, -100px) 
+               rotate(-270deg);
+  }
+  .n10 {
+    transform: translate(-50%, -50%) 
+               rotate(300deg) 
+               translate(0, -100px) 
+               rotate(-300deg);
+  }
+  .n11 {
+    transform: translate(-50%, -50%) 
+               rotate(330deg) 
+               translate(0, -100px) 
+               rotate(-330deg);
+  }
+  .n12 {
+    transform: translate(-50%, -50%) 
+               rotate(0deg)   
+               translate(0, -100px) 
+               rotate(0deg);
+  }
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 30px;
+}
+.start {
+    padding: 15px;
+    background-color: #cbe1ff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+.stop {
+    padding: 15px;
+    background-color: #cbe1ff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+.start:hover {
+    background-color: #a7cafa;
+}
+
+.stop:hover {
+    background-color: #a7cafa;
+}
+
+.again {
+    padding: 15px;
+    background-color: #cbe1ff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+.again:hover {
+    background-color: #a7cafa;
+}
+
+
+
+
+
+
+
+
